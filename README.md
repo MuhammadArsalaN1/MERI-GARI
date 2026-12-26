@@ -443,7 +443,10 @@ Do not share passwords, vehicle identification numbers or other sensitive person
 ## License
 
 License information will be provided when the project's distribution terms are finalized.
-
+at the moment its free and open source 
+for any issue or assistance 
+please right us on info@itcorpinc.com
+or whatsapp +923082791393
 ---
 
 **Meri Gari — Apni Gari. Apna Dashboard. Apna Experience.**
